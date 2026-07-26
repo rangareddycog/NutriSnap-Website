@@ -1,0 +1,6 @@
+{
+  "name": "NutriSnap",
+  "description": "High-performance adult fitness & nutrition web application with Mifflin-St Jeor TDEE calculations, MET activity calorie tracking, 30-day burn forecasting, exercise library, and nutrition guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
